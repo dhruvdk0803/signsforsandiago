@@ -174,7 +174,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* NEW: Our Process Section (Conversion Booster) */}
+        {/* Our Process Section */}
         <section className="py-20 md:py-32 bg-white">
           <div className="container mx-auto px-4 md:px-8">
             <motion.div 
@@ -228,7 +228,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Services Grid */}
+        {/* UPGRADED Services Grid with Images */}
         <section id="services" className="py-20 bg-gray-50">
           <div className="container mx-auto px-4 md:px-8">
             <motion.div 
@@ -249,66 +249,90 @@ export default function Home() {
               variants={staggerContainer}
               className="grid grid-cols-1 md:grid-cols-2 gap-8"
             >
-              {/* Service 1 */}
-              <motion.div variants={fadeInUp} className="bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-shadow group">
-                <div className="w-16 h-16 bg-red-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                  <GraduationCap size={32} />
+              {/* Service 1: Educational */}
+              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
+                <div className="h-56 w-full overflow-hidden relative">
+                  <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=2070&auto=format&fit=crop" alt="Educational Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
+                    <GraduationCap size={24} />
+                  </div>
                 </div>
-                <h3 className="text-2xl font-bold mb-4">Educational Signs</h3>
-                <p className="text-gray-600 mb-6 leading-relaxed">
-                  Represent your school proudly and with enthusiasm by creating a custom sign to catch eyes with our expert team. Show potential future students, visitors and all audiences your school spirit.
-                </p>
-                <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">
-                  Learn more <ArrowRight size={16} className="ml-1" />
-                </a>
+                <div className="p-6 md:p-8 flex-grow flex flex-col">
+                  <h3 className="text-2xl font-bold mb-4">Educational Signs</h3>
+                  <p className="text-gray-600 mb-6 leading-relaxed flex-grow">
+                    Represent your school proudly and with enthusiasm by creating a custom sign to catch eyes with our expert team. Show potential future students, visitors and all audiences your school spirit.
+                  </p>
+                  <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all mt-auto">
+                    Learn more <ArrowRight size={16} className="ml-1" />
+                  </a>
+                </div>
               </motion.div>
 
-              {/* Service 2 */}
-              <motion.div variants={fadeInUp} className="bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-shadow group">
-                <div className="w-16 h-16 bg-red-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                  <Store size={32} />
+              {/* Service 2: Retail */}
+              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
+                <div className="h-56 w-full overflow-hidden relative">
+                  <img src="/images/blackrock-sign.png" alt="Retail Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
+                    <Store size={24} />
+                  </div>
                 </div>
-                <h3 className="text-2xl font-bold mb-4">New Retail Signs</h3>
-                <p className="text-gray-600 mb-6 leading-relaxed">
-                  Create lasting, first impressions with your customers before they even step foot into your establishment. A custom sign will enhance and strengthen your branding inside and outside your store.
-                </p>
-                <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">
-                  Learn more <ArrowRight size={16} className="ml-1" />
-                </a>
+                <div className="p-6 md:p-8 flex-grow flex flex-col">
+                  <h3 className="text-2xl font-bold mb-4">New Retail Signs</h3>
+                  <p className="text-gray-600 mb-6 leading-relaxed flex-grow">
+                    Create lasting, first impressions with your customers before they even step foot into your establishment. A custom sign will enhance and strengthen your branding inside and outside your store.
+                  </p>
+                  <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all mt-auto">
+                    Learn more <ArrowRight size={16} className="ml-1" />
+                  </a>
+                </div>
               </motion.div>
 
-              {/* Service 3 */}
-              <motion.div variants={fadeInUp} className="bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-shadow group">
-                <div className="w-16 h-16 bg-red-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                  <Building2 size={32} />
+              {/* Service 3: Business Parks (Using Fullerton Image) */}
+              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
+                <div className="h-56 w-full overflow-hidden relative">
+                  <img src="/images/fullerton-sign.png" alt="Business Park Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
+                    <Building2 size={24} />
+                  </div>
                 </div>
-                <h3 className="text-2xl font-bold mb-4">Business Parks</h3>
-                <p className="text-gray-600 mb-6 leading-relaxed">
-                  If you want your park to stand out from the crowd, increase its value, and attract more customers for the park tenants, we can create custom business signs!
-                </p>
-                <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">
-                  Learn more <ArrowRight size={16} className="ml-1" />
-                </a>
+                <div className="p-6 md:p-8 flex-grow flex flex-col">
+                  <h3 className="text-2xl font-bold mb-4">Business Parks</h3>
+                  <p className="text-gray-600 mb-6 leading-relaxed flex-grow">
+                    If you want your park to stand out from the crowd, increase its value, and attract more customers for the park tenants, we can create custom business signs!
+                  </p>
+                  <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all mt-auto">
+                    Learn more <ArrowRight size={16} className="ml-1" />
+                  </a>
+                </div>
               </motion.div>
 
-              {/* Service 4 */}
-              <motion.div variants={fadeInUp} className="bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-shadow group">
-                <div className="w-16 h-16 bg-red-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                  <Building size={32} />
+              {/* Service 4: Franchise */}
+              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
+                <div className="h-56 w-full overflow-hidden relative">
+                  <img src="/images/panda-sign.png" alt="Franchise Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
+                    <Building size={24} />
+                  </div>
                 </div>
-                <h3 className="text-2xl font-bold mb-4">Franchise Signs</h3>
-                <p className="text-gray-600 mb-6 leading-relaxed">
-                  If you are opening a new franchise, let us create a cohesive appearance for your franchise by creating signs using your brand's color, font, logo, and size specifications.
-                </p>
-                <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">
-                  Learn more <ArrowRight size={16} className="ml-1" />
-                </a>
+                <div className="p-6 md:p-8 flex-grow flex flex-col">
+                  <h3 className="text-2xl font-bold mb-4">Franchise Signs</h3>
+                  <p className="text-gray-600 mb-6 leading-relaxed flex-grow">
+                    If you are opening a new franchise, let us create a cohesive appearance for your franchise by creating signs using your brand's color, font, logo, and size specifications.
+                  </p>
+                  <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all mt-auto">
+                    Learn more <ArrowRight size={16} className="ml-1" />
+                  </a>
+                </div>
               </motion.div>
             </motion.div>
           </div>
         </section>
 
-        {/* NEW: Mid-Page CTA Banner */}
+        {/* Mid-Page CTA Banner */}
         <section className="py-16 bg-primary text-white relative overflow-hidden">
           <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1559589689-577aabd1ce4c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-luminosity"></div>
           <div className="container mx-auto px-4 md:px-8 relative z-10">
@@ -332,7 +356,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Featured Projects Gallery */}
+        {/* Featured Projects Gallery (Expanded to 6 items) */}
         <section id="projects" className="py-20 md:py-32 bg-white">
           <div className="container mx-auto px-4 md:px-8">
             <motion.div 
@@ -354,7 +378,7 @@ export default function Home() {
               whileInView="visible"
               viewport={{ once: true }}
               variants={staggerContainer}
-              className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+              className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
             >
               {/* Project 1 */}
               <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
@@ -395,7 +419,7 @@ export default function Home() {
                 </div>
               </motion.div>
 
-              {/* Project 4 (New Rita's Sign) */}
+              {/* Project 4 */}
               <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
                 <img 
                   src="/images/ritas-sign.png" 
@@ -405,6 +429,32 @@ export default function Home() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                   <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Franchise Signage</h3>
                   <p className="text-gray-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Rita's Ice</p>
+                </div>
+              </motion.div>
+
+              {/* Project 5 (New Fullerton Sign) */}
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+                <img 
+                  src="/images/fullerton-sign.png" 
+                  alt="Fullerton Brea Business Park Sign" 
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                  <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Business Park Signs</h3>
+                  <p className="text-gray-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Fullerton Brea Business Park</p>
+                </div>
+              </motion.div>
+
+              {/* Project 6 (Fabrication/Installation placeholder to balance grid) */}
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+                <img 
+                  src="https://images.unsplash.com/photo-1554463529-e27854014799?q=80&w=2070&auto=format&fit=crop" 
+                  alt="Custom Sign Fabrication" 
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                  <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Custom Fabrication</h3>
+                  <p className="text-gray-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">In-House Manufacturing</p>
                 </div>
               </motion.div>
             </motion.div>
