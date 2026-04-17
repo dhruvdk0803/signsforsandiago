@@ -43,7 +43,6 @@ export default function Home() {
         <section className="relative bg-secondary text-white overflow-hidden">
           {/* Background Elements */}
           <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1559589689-577aabd1ce4c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-luminosity"></div>
-          <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/20 to-transparent blur-3xl opacity-50"></div>
           
           <div className="container mx-auto px-4 md:px-8 py-20 md:py-32 relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
@@ -84,7 +83,7 @@ export default function Home() {
                 </motion.p>
                 
                 <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row gap-4">
-                  <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-8 h-14 text-lg shadow-[0_0_20px_rgba(225,29,72,0.4)] hover:shadow-[0_0_30px_rgba(225,29,72,0.6)] transition-all">
+                  <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-8 h-14 text-lg shadow-lg hover:shadow-xl transition-all">
                     Get a Free Quote
                   </Button>
                   <Button size="lg" variant="outline" className="bg-white/5 border-white/20 text-white hover:bg-white hover:text-secondary font-bold rounded-full px-8 h-14 text-lg backdrop-blur-sm">
@@ -111,7 +110,6 @@ export default function Home() {
                 transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
                 className="relative hidden md:block"
               >
-                <div className="absolute inset-0 bg-primary/30 blur-[100px] rounded-full"></div>
                 <div className="relative rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl aspect-[4/3] group">
                   <img 
                     src="/images/blackrock-sign.png" 
@@ -125,7 +123,7 @@ export default function Home() {
                 <motion.div 
                   animate={{ y: [0, -10, 0] }}
                   transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-                  className="absolute -bottom-8 -left-8 bg-white text-secondary p-5 rounded-2xl shadow-2xl flex items-center gap-4 border border-gray-100"
+                  className="absolute -bottom-8 -left-8 bg-white text-secondary p-5 rounded-2xl shadow-xl flex items-center gap-4 border border-gray-100"
                 >
                   <div className="bg-red-50 p-3 rounded-full text-primary">
                     <Building2 size={28} />
@@ -137,20 +135,6 @@ export default function Home() {
                 </motion.div>
               </motion.div>
 
-            </div>
-          </div>
-        </section>
-
-        {/* Trusted By Banner */}
-        <section className="border-b border-gray-200 bg-white py-8">
-          <div className="container mx-auto px-4 md:px-8">
-            <p className="text-center text-sm font-bold text-gray-400 uppercase tracking-widest mb-6">Trusted by industry leaders</p>
-            <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-60 grayscale">
-              <span className="text-xl md:text-2xl font-black">HOME DEPOT</span>
-              <span className="text-xl md:text-2xl font-black">HARBOR FREIGHT</span>
-              <span className="text-xl md:text-2xl font-black">PANDA EXPRESS</span>
-              <span className="text-xl md:text-2xl font-black">STATE FARM</span>
-              <span className="text-xl md:text-2xl font-black">CHASE BANK</span>
             </div>
           </div>
         </section>
@@ -200,7 +184,7 @@ export default function Home() {
 
               {/* Step 1 */}
               <motion.div variants={fadeInUp} className="relative z-10 flex flex-col items-center text-center group">
-                <div className="w-24 h-24 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:border-primary group-hover:shadow-xl transition-all duration-300">
+                <div className="w-24 h-24 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:border-primary group-hover:shadow-lg transition-all duration-300">
                   <PenTool size={32} className="text-primary" />
                 </div>
                 <h3 className="text-2xl font-bold mb-3">1. Custom Design</h3>
@@ -209,7 +193,7 @@ export default function Home() {
 
               {/* Step 2 */}
               <motion.div variants={fadeInUp} className="relative z-10 flex flex-col items-center text-center group">
-                <div className="w-24 h-24 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:border-primary group-hover:shadow-xl transition-all duration-300">
+                <div className="w-24 h-24 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:border-primary group-hover:shadow-lg transition-all duration-300">
                   <Hammer size={32} className="text-primary" />
                 </div>
                 <h3 className="text-2xl font-bold mb-3">2. In-House Fabrication</h3>
@@ -218,7 +202,7 @@ export default function Home() {
 
               {/* Step 3 */}
               <motion.div variants={fadeInUp} className="relative z-10 flex flex-col items-center text-center group">
-                <div className="w-24 h-24 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:border-primary group-hover:shadow-xl transition-all duration-300">
+                <div className="w-24 h-24 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:border-primary group-hover:shadow-lg transition-all duration-300">
                   <Truck size={32} className="text-primary" />
                 </div>
                 <h3 className="text-2xl font-bold mb-3">3. Pro Installation</h3>
@@ -250,11 +234,11 @@ export default function Home() {
               className="grid grid-cols-1 md:grid-cols-2 gap-8"
             >
               {/* Service 1: Educational */}
-              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
+              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-lg transition-all group overflow-hidden flex flex-col">
                 <div className="h-56 w-full overflow-hidden relative">
-                  <img src="/images/education-sign.png" alt="Educational Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <img src="/images/education-sign.png" alt="Educational Signs" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
+                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-md">
                     <GraduationCap size={24} />
                   </div>
                 </div>
@@ -270,11 +254,11 @@ export default function Home() {
               </motion.div>
 
               {/* Service 2: Retail */}
-              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
+              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-lg transition-all group overflow-hidden flex flex-col">
                 <div className="h-56 w-full overflow-hidden relative">
-                  <img src="/images/retail-sign.png" alt="Retail Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <img src="/images/retail-sign.png" alt="Retail Signs" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
+                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-md">
                     <Store size={24} />
                   </div>
                 </div>
@@ -290,11 +274,11 @@ export default function Home() {
               </motion.div>
 
               {/* Service 3: Business Parks */}
-              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
+              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-lg transition-all group overflow-hidden flex flex-col">
                 <div className="h-56 w-full overflow-hidden relative">
-                  <img src="/images/fullerton-sign.png" alt="Business Park Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <img src="/images/fullerton-sign.png" alt="Business Park Signs" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
+                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-md">
                     <Building2 size={24} />
                   </div>
                 </div>
@@ -310,11 +294,11 @@ export default function Home() {
               </motion.div>
 
               {/* Service 4: Franchise */}
-              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
+              <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-lg transition-all group overflow-hidden flex flex-col">
                 <div className="h-56 w-full overflow-hidden relative">
-                  <img src="/images/panda-sign.png" alt="Franchise Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <img src="/images/panda-sign.png" alt="Franchise Signs" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
+                  <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-md">
                     <Building size={24} />
                   </div>
                 </div>
@@ -342,7 +326,7 @@ export default function Home() {
                 <p className="text-white/80 text-lg">Get a free consultation and quote for your custom sign project today.</p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4 shrink-0">
-                <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-bold rounded-full px-8 h-14 text-lg shadow-xl">
+                <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-bold rounded-full px-8 h-14 text-lg shadow-md">
                   Get a Quote
                 </Button>
                 <a href="tel:760-840-1350">
@@ -381,11 +365,11 @@ export default function Home() {
               className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
             >
               {/* Project 1 */}
-              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-md aspect-square bg-gray-100">
                 <img 
                   src="/images/blackrock-sign.png" 
                   alt="Black Rock Coffee Bar Illuminated Sign" 
-                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                   <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Illuminated Retail Signs</h3>
@@ -394,11 +378,11 @@ export default function Home() {
               </motion.div>
 
               {/* Project 2 */}
-              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-md aspect-square bg-gray-100">
                 <img 
                   src="/images/panda-sign.png" 
                   alt="Panda Express Franchise Sign" 
-                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                   <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Restaurant Signage</h3>
@@ -407,11 +391,11 @@ export default function Home() {
               </motion.div>
 
               {/* Project 3 */}
-              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-md aspect-square bg-gray-100">
                 <img 
                   src="/images/monument-sign.png" 
                   alt="Sorrento Commerce Park Monument Sign" 
-                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                   <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Monument Signs</h3>
@@ -420,11 +404,11 @@ export default function Home() {
               </motion.div>
 
               {/* Project 4 */}
-              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-md aspect-square bg-gray-100">
                 <img 
                   src="/images/ritas-sign.png" 
                   alt="Rita's Ice Franchise Sign" 
-                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                   <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Franchise Signage</h3>
@@ -433,11 +417,11 @@ export default function Home() {
               </motion.div>
 
               {/* Project 5 */}
-              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-md aspect-square bg-gray-100">
                 <img 
                   src="/images/fullerton-sign.png" 
                   alt="Fullerton Brea Business Park Sign" 
-                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                   <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Business Park Signs</h3>
@@ -446,11 +430,11 @@ export default function Home() {
               </motion.div>
 
               {/* Project 6 */}
-              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-md aspect-square bg-gray-100">
                 <img 
                   src="/images/retail-sign.png" 
                   alt="Custom Retail Sign" 
-                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                   <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Custom Retail Signs</h3>
@@ -497,15 +481,14 @@ export default function Home() {
                 variants={fadeInUp}
                 className="relative"
               >
-                <div className="aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden relative">
-                  <div className="absolute inset-0 bg-primary/20 mix-blend-multiply z-10"></div>
+                <div className="aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden relative shadow-xl">
                   <img 
-                    src="https://images.unsplash.com/photo-1582490784218-81666c890615?q=80&w=2070&auto=format&fit=crop" 
+                    src="/images/monument-sign.png" 
                     alt="Sign Installation" 
                     className="object-cover w-full h-full"
                   />
                 </div>
-                <div className="absolute -bottom-8 -left-8 bg-primary text-white p-8 rounded-3xl shadow-2xl hidden md:block">
+                <div className="absolute -bottom-8 -left-8 bg-primary text-white p-8 rounded-3xl shadow-xl hidden md:block">
                   <p className="text-4xl font-black mb-2">100%</p>
                   <p className="font-bold uppercase tracking-wider text-sm">In-House Production</p>
                 </div>
@@ -564,7 +547,6 @@ export default function Home() {
         {/* Final CTA Section */}
         <section className="py-24 bg-secondary text-white text-center relative overflow-hidden">
           <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1559589689-577aabd1ce4c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-luminosity"></div>
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/20 blur-[120px] rounded-full pointer-events-none"></div>
           
           <div className="container mx-auto px-4 relative z-10">
             <motion.div
@@ -579,7 +561,7 @@ export default function Home() {
                 If you're starting a new business, refreshing your company's branding, or want new signage that matches your current branding, we'll get the job done.
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-4">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-10 h-16 text-lg shadow-[0_0_20px_rgba(225,29,72,0.4)] hover:-translate-y-1 transition-all">
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-10 h-16 text-lg shadow-lg hover:-translate-y-1 transition-all">
                   Get Your Free Quote
                 </Button>
                 <a href="tel:760-840-1350">
