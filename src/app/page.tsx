@@ -1,7 +1,7 @@
 "use client";
 
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, Variants } from 'framer-motion';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { Button } from '@/components/ui/button';
@@ -15,12 +15,12 @@ import {
   Star
 } from 'lucide-react';
 
-const fadeInUp = {
+const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
 };
 
-const staggerContainer = {
+const staggerContainer: Variants = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
@@ -155,6 +155,72 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Featured Projects Gallery */}
+        <section id="projects" className="py-20 md:py-32 bg-white">
+          <div className="container mx-auto px-4 md:px-8">
+            <motion.div 
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={fadeInUp}
+              className="text-center mb-16"
+            >
+              <h2 className="text-3xl md:text-5xl font-black mb-6">Our Recent Work</h2>
+              <div className="w-24 h-1.5 bg-primary mx-auto rounded-full"></div>
+              <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto">
+                Take a look at some of the high-quality custom signs we've designed, manufactured, and installed for businesses across the country.
+              </p>
+            </motion.div>
+
+            <motion.div 
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={staggerContainer}
+              className="grid grid-cols-1 md:grid-cols-3 gap-8"
+            >
+              {/* Project 1 */}
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+                <img 
+                  src="/images/blackrock-sign.png" 
+                  alt="Black Rock Coffee Bar Illuminated Sign" 
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                  <h3 className="text-white text-2xl font-bold mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Illuminated Retail Signs</h3>
+                  <p className="text-gray-300 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Black Rock Coffee Bar</p>
+                </div>
+              </motion.div>
+
+              {/* Project 2 */}
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+                <img 
+                  src="/images/panda-sign.png" 
+                  alt="Panda Express Franchise Sign" 
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                  <h3 className="text-white text-2xl font-bold mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Franchise Signage</h3>
+                  <p className="text-gray-300 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Panda Express</p>
+                </div>
+              </motion.div>
+
+              {/* Project 3 */}
+              <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
+                <img 
+                  src="/images/monument-sign.png" 
+                  alt="Sorrento Commerce Park Monument Sign" 
+                  className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                  <h3 className="text-white text-2xl font-bold mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Monument Signs</h3>
+                  <p className="text-gray-300 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Sorrento Commerce Park</p>
+                </div>
+              </motion.div>
+            </motion.div>
+          </div>
+        </section>
+
         {/* Why Us Section */}
         <section className="py-20 md:py-32 bg-secondary text-white">
           <div className="container mx-auto px-4 md:px-8">
@@ -209,7 +275,7 @@ export default function Home() {
         </section>
 
         {/* Testimonials */}
-        <section className="py-20 md:py-32 bg-white">
+        <section className="py-20 md:py-32 bg-gray-50">
           <div className="container mx-auto px-4 md:px-8">
             <motion.div 
               initial="hidden"
@@ -243,7 +309,7 @@ export default function Home() {
                   text: "I appreciate the professional service and excellent results that I received. The staff is congenial and helpful, and the work was completed before the due date. I am very impressed with their expertise."
                 }
               ].map((testimonial, i) => (
-                <motion.div key={i} variants={fadeInUp} className="bg-gray-50 p-8 rounded-3xl relative">
+                <motion.div key={i} variants={fadeInUp} className="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 relative">
                   <div className="flex text-primary mb-4">
                     {[...Array(5)].map((_, i) => <Star key={i} size={16} fill="currentColor" />)}
                   </div>
