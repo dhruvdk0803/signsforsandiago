@@ -139,6 +139,34 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Trusted By Banner (Rotating Marquee) */}
+        <section className="border-b border-gray-200 bg-white py-8 overflow-hidden">
+          <div className="container mx-auto px-4 md:px-8 mb-6">
+            <p className="text-center text-sm font-bold text-gray-400 uppercase tracking-widest">Trusted by industry leaders</p>
+          </div>
+          <div className="relative flex overflow-x-hidden">
+            <motion.div
+              className="flex whitespace-nowrap items-center gap-16 px-8 opacity-60 grayscale"
+              animate={{ x: ["0%", "-50%"] }}
+              transition={{ repeat: Infinity, ease: "linear", duration: 25 }}
+            >
+              {/* Items repeated twice to make -50% perfectly loop */}
+              {[...Array(2)].map((_, i) => (
+                <React.Fragment key={i}>
+                  <span className="text-xl md:text-2xl font-black">HOME DEPOT</span>
+                  <span className="text-xl md:text-2xl font-black">HARBOR FREIGHT</span>
+                  <span className="text-xl md:text-2xl font-black">PANDA EXPRESS</span>
+                  <span className="text-xl md:text-2xl font-black">STATE FARM</span>
+                  <span className="text-xl md:text-2xl font-black">CHASE BANK</span>
+                  <span className="text-xl md:text-2xl font-black">WALMART</span>
+                  <span className="text-xl md:text-2xl font-black">TARGET</span>
+                  <span className="text-xl md:text-2xl font-black">STARBUCKS</span>
+                </React.Fragment>
+              ))}
+            </motion.div>
+          </div>
+        </section>
+
         {/* About / Intro Section */}
         <section id="about" className="py-20 md:py-32 bg-gray-50">
           <div className="container mx-auto px-4 md:px-8">
@@ -152,7 +180,7 @@ export default function Home() {
               <h2 className="text-3xl md:text-5xl font-black mb-6">High Quality Commercial Signs</h2>
               <div className="w-24 h-1.5 bg-primary mx-auto mb-8 rounded-full"></div>
               <p className="text-lg text-gray-600 leading-relaxed">
-                Signs for America knows the impact quality signs help to raise brand awareness, increase sales, boost profits, and reach more customers. We have a team of experts who will assist you in achieving your business goals. From illuminated channel letter signs to monument sign designs. We design attractive signage that lasts for years. If you're starting a new business, refreshing your company's branding, or want new signage that matches your current branding, we'll get the job done!
+                Signs for San Diego knows the impact quality signs help to raise brand awareness, increase sales, boost profits, and reach more customers. We have a team of experts who will assist you in achieving your business goals. From illuminated channel letter signs to monument sign designs. We design attractive signage that lasts for years. If you're starting a new business, refreshing your company's branding, or want new signage that matches your current branding, we'll get the job done!
               </p>
             </motion.div>
           </div>
@@ -455,10 +483,10 @@ export default function Home() {
                 viewport={{ once: true }}
                 variants={fadeInUp}
               >
-                <h2 className="text-3xl md:text-5xl font-black mb-6">Why Signs for America?</h2>
+                <h2 className="text-3xl md:text-5xl font-black mb-6">Why Signs for San Diego?</h2>
                 <div className="w-24 h-1.5 bg-primary mb-8 rounded-full"></div>
                 <p className="text-lg text-gray-300 mb-8 leading-relaxed">
-                  We're the best at what we do! Get service from a licensed, insured company with COI's and professional, safe execution. Signs for America runs a highly reputable, safe, effective, licensed, and bonded operation with nearly 100% in-house staff and equipment.
+                  We're the best at what we do! Get service from a licensed, insured company with COI's and professional, safe execution. Signs for San Diego runs a highly reputable, safe, effective, licensed, and bonded operation with nearly 100% in-house staff and equipment.
                 </p>
                 <ul className="space-y-4">
                   {[
@@ -521,7 +549,7 @@ export default function Home() {
               {[
                 {
                   name: "Stephen Burden",
-                  text: "Signs for America is the best sign shop. The owner Frank is a sign nerd...and that's a good thing! He goes the extra distance to ensure the sign you get is the sign you want and then some. Highly recommended."
+                  text: "Signs for San Diego is the best sign shop. The owner Frank is a sign nerd...and that's a good thing! He goes the extra distance to ensure the sign you get is the sign you want and then some. Highly recommended."
                 },
                 {
                   name: "Joe Campbell",

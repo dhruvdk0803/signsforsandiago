@@ -10,7 +10,7 @@ export function Footer() {
           <div className="space-y-4 lg:col-span-2">
             <h3 className="text-2xl font-black uppercase tracking-tighter flex items-center gap-2">
               <span className="text-primary">SIGNS</span>
-              <span>FOR AMERICA</span>
+              <span>FOR SAN DIEGO</span>
             </h3>
             <p className="text-gray-400 max-w-md">
               Building Inspiring Signs. Quality signs will help raise brand awareness, bring in more business, increase sales, and boost profits.
@@ -50,7 +50,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
-          <p>Copyright © {new Date().getFullYear()} – Signs For America | All Rights Reserved</p>
+          <p>Copyright © {new Date().getFullYear()} – Signs For San Diego | All Rights Reserved</p>
           <div className="mt-4 md:mt-0 space-x-4">
             <a href="#" className="hover:text-white">Privacy Policy</a>
             <a href="#" className="hover:text-white">Terms of Service</a>

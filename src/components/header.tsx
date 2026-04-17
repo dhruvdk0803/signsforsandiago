@@ -32,7 +32,7 @@ export function Header() {
       {/* Top Bar */}
       <div className="bg-secondary text-secondary-foreground py-2 px-4 md:px-8 text-sm hidden md:flex justify-between items-center">
         <div className="flex items-center space-x-4">
-          <span className="font-semibold">Signs for America</span>
+          <span className="font-semibold">Signs for San Diego</span>
           <div className="flex items-center space-x-3">
             <a href="#" className="hover:text-primary transition-colors"><Facebook size={16} /></a>
             <a href="#" className="hover:text-primary transition-colors"><Youtube size={16} /></a>
@@ -63,7 +63,7 @@ export function Header() {
         <div className="flex items-center">
           <a href="#" className="text-2xl md:text-3xl font-black tracking-tighter uppercase flex items-center gap-2">
             <span className="text-primary">SIGNS</span>
-            <span>FOR AMERICA</span>
+            <span>FOR SAN DIEGO</span>
           </a>
         </div>
 
