@@ -12,7 +12,12 @@ import {
   Building, 
   CheckCircle2, 
   ArrowRight,
-  Star
+  Star,
+  PhoneCall,
+  PenTool,
+  Hammer,
+  Truck,
+  ShieldCheck
 } from 'lucide-react';
 
 const fadeInUp: Variants = {
@@ -34,41 +39,124 @@ export default function Home() {
       <Header />
 
       <main className="flex-grow pt-[104px] md:pt-[116px]">
-        {/* Hero Section */}
+        {/* REVAMPED HERO SECTION */}
         <section className="relative bg-secondary text-white overflow-hidden">
-          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1559589689-577aabd1ce4c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-20 mix-blend-luminosity"></div>
-          <div className="absolute inset-0 bg-gradient-to-r from-secondary via-secondary/90 to-transparent"></div>
+          {/* Background Elements */}
+          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1559589689-577aabd1ce4c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-luminosity"></div>
+          <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/20 to-transparent blur-3xl opacity-50"></div>
           
-          <div className="container mx-auto px-4 md:px-8 py-24 md:py-32 lg:py-48 relative z-10">
-            <motion.div 
-              initial="hidden"
-              animate="visible"
-              variants={staggerContainer}
-              className="max-w-3xl"
-            >
-              <motion.div variants={fadeInUp} className="inline-block bg-primary text-white px-4 py-1.5 rounded-full text-sm font-bold mb-6 tracking-wider uppercase">
-                Signs For America
+          <div className="container mx-auto px-4 md:px-8 py-20 md:py-32 relative z-10">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+              
+              {/* Hero Text Content */}
+              <motion.div 
+                initial="hidden"
+                animate="visible"
+                variants={staggerContainer}
+                className="max-w-2xl"
+              >
+                <motion.div variants={fadeInUp} className="flex items-center gap-2 mb-6">
+                  <div className="flex -space-x-2">
+                    {[...Array(4)].map((_, i) => (
+                      <div key={i} className="w-8 h-8 rounded-full border-2 border-secondary bg-gray-300 flex items-center justify-center overflow-hidden">
+                        <img src={`https://i.pravatar.cc/100?img=${i + 10}`} alt="User" />
+                      </div>
+                    ))}
+                  </div>
+                  <div className="flex items-center gap-1 text-yellow-400 ml-2">
+                    <Star size={16} fill="currentColor" />
+                    <Star size={16} fill="currentColor" />
+                    <Star size={16} fill="currentColor" />
+                    <Star size={16} fill="currentColor" />
+                    <Star size={16} fill="currentColor" />
+                  </div>
+                  <span className="text-sm font-medium text-gray-300 ml-1">Trusted by 500+ businesses</span>
+                </motion.div>
+
+                <motion.h1 variants={fadeInUp} className="text-5xl md:text-6xl lg:text-7xl font-black mb-6 leading-[1.1] tracking-tighter">
+                  We <span className="text-primary">Design</span> <br/>
+                  Manufacture <br/>
+                  & <span className="text-primary">Install</span>
+                </motion.h1>
+                
+                <motion.p variants={fadeInUp} className="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed">
+                  Elevate your brand with premium custom signage. From illuminated channel letters to monument signs, we handle everything in-house to ensure your business stands out.
+                </motion.p>
+                
+                <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row gap-4">
+                  <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-8 h-14 text-lg shadow-[0_0_20px_rgba(225,29,72,0.4)] hover:shadow-[0_0_30px_rgba(225,29,72,0.6)] transition-all">
+                    Get a Free Quote
+                  </Button>
+                  <Button size="lg" variant="outline" className="bg-white/5 border-white/20 text-white hover:bg-white hover:text-secondary font-bold rounded-full px-8 h-14 text-lg backdrop-blur-sm">
+                    View Our Work
+                  </Button>
+                </motion.div>
+
+                <motion.div variants={fadeInUp} className="mt-10 flex items-center gap-6 text-sm text-gray-400 font-medium">
+                  <div className="flex items-center gap-2">
+                    <ShieldCheck className="text-primary" size={20} />
+                    <span>Licensed & Insured</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <CheckCircle2 className="text-primary" size={20} />
+                    <span>100% In-House</span>
+                  </div>
+                </motion.div>
               </motion.div>
-              <motion.h1 variants={fadeInUp} className="text-5xl md:text-7xl font-black mb-6 leading-[1.1] tracking-tighter">
-                We Design <span className="text-primary">·</span> Manufacture <span className="text-primary">·</span> Install
-              </motion.h1>
-              <motion.p variants={fadeInUp} className="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed max-w-2xl">
-                At Signs for America, we design in-house with Adobe Illustrator and Flexi. We take your logo and style to design the perfect sign for your business. Installation is our specialty; we install for the signs we make and National Sign Companies.
-              </motion.p>
-              <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-8 h-14 text-lg">
-                  Get a Quote
-                </Button>
-                <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-secondary font-bold rounded-full px-8 h-14 text-lg">
-                  View Our Projects
-                </Button>
+
+              {/* Hero Image Composition */}
+              <motion.div 
+                initial={{ opacity: 0, scale: 0.9, x: 20 }}
+                animate={{ opacity: 1, scale: 1, x: 0 }}
+                transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
+                className="relative hidden md:block"
+              >
+                <div className="absolute inset-0 bg-primary/30 blur-[100px] rounded-full"></div>
+                <div className="relative rounded-[2rem] overflow-hidden border border-white/10 shadow-2xl aspect-[4/3] group">
+                  <img 
+                    src="/images/blackrock-sign.png" 
+                    alt="Premium Illuminated Sign" 
+                    className="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-secondary/80 via-transparent to-transparent"></div>
+                </div>
+                
+                {/* Floating Element */}
+                <motion.div 
+                  animate={{ y: [0, -10, 0] }}
+                  transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
+                  className="absolute -bottom-8 -left-8 bg-white text-secondary p-5 rounded-2xl shadow-2xl flex items-center gap-4 border border-gray-100"
+                >
+                  <div className="bg-red-50 p-3 rounded-full text-primary">
+                    <Building2 size={28} />
+                  </div>
+                  <div>
+                    <p className="font-black text-xl leading-none">#1 Rated</p>
+                    <p className="text-sm text-gray-500 font-medium">Sign Company in CA</p>
+                  </div>
+                </motion.div>
               </motion.div>
-            </motion.div>
+
+            </div>
+          </div>
+        </section>
+
+        {/* Trusted By Banner */}
+        <section className="border-b border-gray-200 bg-white py-8">
+          <div className="container mx-auto px-4 md:px-8">
+            <p className="text-center text-sm font-bold text-gray-400 uppercase tracking-widest mb-6">Trusted by industry leaders</p>
+            <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-60 grayscale">
+              <span className="text-xl md:text-2xl font-black">HOME DEPOT</span>
+              <span className="text-xl md:text-2xl font-black">HARBOR FREIGHT</span>
+              <span className="text-xl md:text-2xl font-black">PANDA EXPRESS</span>
+              <span className="text-xl md:text-2xl font-black">STATE FARM</span>
+              <span className="text-xl md:text-2xl font-black">CHASE BANK</span>
+            </div>
           </div>
         </section>
 
         {/* About / Intro Section */}
-        <section id="about" className="py-20 md:py-32 bg-white">
+        <section id="about" className="py-20 md:py-32 bg-gray-50">
           <div className="container mx-auto px-4 md:px-8">
             <motion.div 
               initial="hidden"
@@ -80,8 +168,62 @@ export default function Home() {
               <h2 className="text-3xl md:text-5xl font-black mb-6">High Quality Commercial Signs</h2>
               <div className="w-24 h-1.5 bg-primary mx-auto mb-8 rounded-full"></div>
               <p className="text-lg text-gray-600 leading-relaxed">
-                Signs for America knows the impact quality signs help to raise brand awareness, increase sales, boost profits, and reach more customers. We have a team of experts who will assist you in achieving your business goals. From illuminated channel letter signs to monument sign designs. We design attractive signage that lasts for years. If you're starting a new business, refreshing your company's branding, or want new signage that matches your current branding, we'll get the job done! We'll stay true to your vision and create signage within your budget and schedule.
+                Signs for America knows the impact quality signs help to raise brand awareness, increase sales, boost profits, and reach more customers. We have a team of experts who will assist you in achieving your business goals. From illuminated channel letter signs to monument sign designs. We design attractive signage that lasts for years. If you're starting a new business, refreshing your company's branding, or want new signage that matches your current branding, we'll get the job done!
               </p>
+            </motion.div>
+          </div>
+        </section>
+
+        {/* NEW: Our Process Section (Conversion Booster) */}
+        <section className="py-20 md:py-32 bg-white">
+          <div className="container mx-auto px-4 md:px-8">
+            <motion.div 
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={fadeInUp}
+              className="text-center mb-16"
+            >
+              <h2 className="text-3xl md:text-5xl font-black mb-6">Our Simple 3-Step Process</h2>
+              <div className="w-24 h-1.5 bg-primary mx-auto rounded-full"></div>
+            </motion.div>
+
+            <motion.div 
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={staggerContainer}
+              className="grid grid-cols-1 md:grid-cols-3 gap-8 relative"
+            >
+              {/* Connecting Line (Desktop only) */}
+              <div className="hidden md:block absolute top-12 left-[15%] right-[15%] h-0.5 bg-gray-200 z-0"></div>
+
+              {/* Step 1 */}
+              <motion.div variants={fadeInUp} className="relative z-10 flex flex-col items-center text-center group">
+                <div className="w-24 h-24 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:border-primary group-hover:shadow-xl transition-all duration-300">
+                  <PenTool size={32} className="text-primary" />
+                </div>
+                <h3 className="text-2xl font-bold mb-3">1. Custom Design</h3>
+                <p className="text-gray-600">We take your logo and style to design the perfect sign using Adobe Illustrator and Flexi.</p>
+              </motion.div>
+
+              {/* Step 2 */}
+              <motion.div variants={fadeInUp} className="relative z-10 flex flex-col items-center text-center group">
+                <div className="w-24 h-24 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:border-primary group-hover:shadow-xl transition-all duration-300">
+                  <Hammer size={32} className="text-primary" />
+                </div>
+                <h3 className="text-2xl font-bold mb-3">2. In-House Fabrication</h3>
+                <p className="text-gray-600">Your signs are manufactured in-house by our expert team using premium, durable materials.</p>
+              </motion.div>
+
+              {/* Step 3 */}
+              <motion.div variants={fadeInUp} className="relative z-10 flex flex-col items-center text-center group">
+                <div className="w-24 h-24 bg-white border-4 border-gray-100 rounded-full flex items-center justify-center mb-6 group-hover:border-primary group-hover:shadow-xl transition-all duration-300">
+                  <Truck size={32} className="text-primary" />
+                </div>
+                <h3 className="text-2xl font-bold mb-3">3. Pro Installation</h3>
+                <p className="text-gray-600">Our licensed crews use bucket trucks and cranes to safely and perfectly install your new sign.</p>
+              </motion.div>
             </motion.div>
           </div>
         </section>
@@ -89,6 +231,17 @@ export default function Home() {
         {/* Services Grid */}
         <section id="services" className="py-20 bg-gray-50">
           <div className="container mx-auto px-4 md:px-8">
+            <motion.div 
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={fadeInUp}
+              className="text-center mb-16"
+            >
+              <h2 className="text-3xl md:text-5xl font-black mb-6">Signage Solutions</h2>
+              <div className="w-24 h-1.5 bg-primary mx-auto rounded-full"></div>
+            </motion.div>
+
             <motion.div 
               initial="hidden"
               whileInView="visible"
@@ -103,7 +256,7 @@ export default function Home() {
                 </div>
                 <h3 className="text-2xl font-bold mb-4">Educational Signs</h3>
                 <p className="text-gray-600 mb-6 leading-relaxed">
-                  Represent your school proudly and with enthusiasm by creating a custom sign to catch eyes with our expert team. Show potential future students, visitors and all audiences your school spirit by adorning your campus with lobby signage, monument signs, dimensional letters and more.
+                  Represent your school proudly and with enthusiasm by creating a custom sign to catch eyes with our expert team. Show potential future students, visitors and all audiences your school spirit.
                 </p>
                 <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">
                   Learn more <ArrowRight size={16} className="ml-1" />
@@ -117,7 +270,7 @@ export default function Home() {
                 </div>
                 <h3 className="text-2xl font-bold mb-4">New Retail Signs</h3>
                 <p className="text-gray-600 mb-6 leading-relaxed">
-                  Create lasting, first impressions with your customers before they even step foot into your establishment with a custom sign for your store. A custom sign will enhance and strengthen your branding inside and outside your store, and attract potential customers in the vicinity.
+                  Create lasting, first impressions with your customers before they even step foot into your establishment. A custom sign will enhance and strengthen your branding inside and outside your store.
                 </p>
                 <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">
                   Learn more <ArrowRight size={16} className="ml-1" />
@@ -131,7 +284,7 @@ export default function Home() {
                 </div>
                 <h3 className="text-2xl font-bold mb-4">Business Parks</h3>
                 <p className="text-gray-600 mb-6 leading-relaxed">
-                  If you want your park to stand out from the crowd, increase its value, and attract more customers for the park tenants, we can create custom business signs! Our experts will design custom signage for your business that will help your customer identify your brand name.
+                  If you want your park to stand out from the crowd, increase its value, and attract more customers for the park tenants, we can create custom business signs!
                 </p>
                 <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">
                   Learn more <ArrowRight size={16} className="ml-1" />
@@ -145,13 +298,37 @@ export default function Home() {
                 </div>
                 <h3 className="text-2xl font-bold mb-4">Franchise Signs</h3>
                 <p className="text-gray-600 mb-6 leading-relaxed">
-                  If you are opening a new franchise, let us create a cohesive appearance for your franchise by creating signs using your brand's color, font, logo, and size specifications. We ensure consistency across all your locations.
+                  If you are opening a new franchise, let us create a cohesive appearance for your franchise by creating signs using your brand's color, font, logo, and size specifications.
                 </p>
                 <a href="#" className="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">
                   Learn more <ArrowRight size={16} className="ml-1" />
                 </a>
               </motion.div>
             </motion.div>
+          </div>
+        </section>
+
+        {/* NEW: Mid-Page CTA Banner */}
+        <section className="py-16 bg-primary text-white relative overflow-hidden">
+          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1559589689-577aabd1ce4c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-luminosity"></div>
+          <div className="container mx-auto px-4 md:px-8 relative z-10">
+            <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+              <div className="text-center md:text-left">
+                <h2 className="text-3xl md:text-4xl font-black mb-2">Ready to upgrade your visibility?</h2>
+                <p className="text-white/80 text-lg">Get a free consultation and quote for your custom sign project today.</p>
+              </div>
+              <div className="flex flex-col sm:flex-row gap-4 shrink-0">
+                <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-bold rounded-full px-8 h-14 text-lg shadow-xl">
+                  Get a Quote
+                </Button>
+                <a href="tel:760-840-1350">
+                  <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-primary font-bold rounded-full px-8 h-14 text-lg flex items-center gap-2">
+                    <PhoneCall size={20} />
+                    760-840-1350
+                  </Button>
+                </a>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -321,9 +498,11 @@ export default function Home() {
           </div>
         </section>
 
-        {/* CTA Section */}
-        <section className="py-24 bg-primary text-white text-center relative overflow-hidden">
+        {/* Final CTA Section */}
+        <section className="py-24 bg-secondary text-white text-center relative overflow-hidden">
           <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1559589689-577aabd1ce4c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-luminosity"></div>
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/20 blur-[120px] rounded-full pointer-events-none"></div>
+          
           <div className="container mx-auto px-4 relative z-10">
             <motion.div
               initial="hidden"
@@ -332,13 +511,21 @@ export default function Home() {
               variants={fadeInUp}
               className="max-w-3xl mx-auto"
             >
-              <h2 className="text-4xl md:text-6xl font-black mb-6">Want to See More?</h2>
-              <p className="text-xl mb-10 text-white/90 leading-relaxed">
+              <h2 className="text-4xl md:text-6xl font-black mb-6">Let's Build Something Great</h2>
+              <p className="text-xl mb-10 text-gray-300 leading-relaxed">
                 If you're starting a new business, refreshing your company's branding, or want new signage that matches your current branding, we'll get the job done.
               </p>
-              <Button size="lg" className="bg-white text-primary hover:bg-gray-100 font-bold rounded-full px-10 h-16 text-lg shadow-xl hover:shadow-2xl transition-all hover:-translate-y-1">
-                SEE MORE PROJECTS
-              </Button>
+              <div className="flex flex-col sm:flex-row justify-center gap-4">
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-10 h-16 text-lg shadow-[0_0_20px_rgba(225,29,72,0.4)] hover:-translate-y-1 transition-all">
+                  Get Your Free Quote
+                </Button>
+                <a href="tel:760-840-1350">
+                  <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-secondary font-bold rounded-full px-10 h-16 text-lg flex items-center gap-2 hover:-translate-y-1 transition-all">
+                    <PhoneCall size={20} />
+                    Call 760-840-1350
+                  </Button>
+                </a>
+              </div>
             </motion.div>
           </div>
         </section>
