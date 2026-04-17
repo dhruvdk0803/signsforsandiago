@@ -272,7 +272,7 @@ export default function Home() {
               {/* Service 2: Retail */}
               <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
                 <div className="h-56 w-full overflow-hidden relative">
-                  <img src="/images/blackrock-sign.png" alt="Retail Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <img src="/images/retail-sign.png" alt="Retail Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                   <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
                     <Store size={24} />
@@ -289,7 +289,7 @@ export default function Home() {
                 </div>
               </motion.div>
 
-              {/* Service 3: Business Parks (Using Fullerton Image) */}
+              {/* Service 3: Business Parks */}
               <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
                 <div className="h-56 w-full overflow-hidden relative">
                   <img src="/images/fullerton-sign.png" alt="Business Park Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
@@ -356,7 +356,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Featured Projects Gallery (Expanded to 6 items) */}
+        {/* Featured Projects Gallery */}
         <section id="projects" className="py-20 md:py-32 bg-white">
           <div className="container mx-auto px-4 md:px-8">
             <motion.div 
@@ -432,7 +432,7 @@ export default function Home() {
                 </div>
               </motion.div>
 
-              {/* Project 5 (New Fullerton Sign) */}
+              {/* Project 5 */}
               <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
                 <img 
                   src="/images/fullerton-sign.png" 
@@ -445,16 +445,16 @@ export default function Home() {
                 </div>
               </motion.div>
 
-              {/* Project 6 (Fabrication/Installation placeholder to balance grid) */}
+              {/* Project 6 */}
               <motion.div variants={fadeInUp} className="group relative overflow-hidden rounded-3xl shadow-lg aspect-square bg-gray-100">
                 <img 
-                  src="https://images.unsplash.com/photo-1554463529-e27854014799?q=80&w=2070&auto=format&fit=crop" 
-                  alt="Custom Sign Fabrication" 
+                  src="/images/retail-sign.png" 
+                  alt="Custom Retail Sign" 
                   className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                  <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Custom Fabrication</h3>
-                  <p className="text-gray-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">In-House Manufacturing</p>
+                  <h3 className="text-white text-xl font-bold mb-1 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Custom Retail Signs</h3>
+                  <p className="text-gray-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Boutique Signage</p>
                 </div>
               </motion.div>
             </motion.div>
