@@ -252,7 +252,7 @@ export default function Home() {
               {/* Service 1: Educational */}
               <motion.div variants={fadeInUp} className="bg-white rounded-3xl shadow-sm border border-gray-100 hover:shadow-xl transition-all group overflow-hidden flex flex-col">
                 <div className="h-56 w-full overflow-hidden relative">
-                  <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=2070&auto=format&fit=crop" alt="Educational Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <img src="/images/education-sign.png" alt="Educational Signs" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
                   <div className="absolute bottom-4 left-6 w-12 h-12 bg-primary text-white rounded-xl flex items-center justify-center shadow-lg">
                     <GraduationCap size={24} />
